@@ -1,0 +1,29 @@
+{
+  "name": "simple-nlp-context-aware-chatbot",
+  "version": "1.0.0",
+  "description": "An NLP-powered context-aware chatbot with Node.js backend and Next.js frontend",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix frontend && npm install --prefix backend",
+    "dev": "concurrently \"npm run dev --prefix frontend\" \"npm run dev --prefix backend\"",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "build:frontend": "npm run build --prefix frontend",
+    "start:frontend": "npm run start --prefix frontend",
+    "start:backend": "npm run start --prefix backend"
+  },
+  "keywords": [
+    "chatbot",
+    "nlp",
+    "context-aware",
+    "nodejs",
+    "nextjs",
+    "express",
+    "node-nlp"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

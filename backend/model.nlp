@@ -1,0 +1,1654 @@
+{
+  "settings": {
+    "languages": [
+      "en"
+    ],
+    "forceNER": true,
+    "tag": "nlp",
+    "threshold": 0.5,
+    "autoLoad": true,
+    "autoSave": true,
+    "modelFileName": "model.nlp",
+    "executeActionsBeforeAnswers": false,
+    "calculateSentiment": true
+  },
+  "nluManager": {
+    "settings": {
+      "tag": "nlu-manager"
+    },
+    "locales": [
+      "en"
+    ],
+    "languageNames": {},
+    "domainManagers": {
+      "en": {
+        "settings": {
+          "locale": "en",
+          "trainByDomain": false,
+          "tag": "domain-manager-en",
+          "nluByDomain": {
+            "default": {
+              "className": "NeuralNlu",
+              "settings": {}
+            }
+          },
+          "useStemDict": true
+        },
+        "stemDict": {
+          "are,hour,what,your": {
+            "intent": "hours",
+            "domain": "default"
+          },
+          "do,open,when,you": {
+            "intent": "hours",
+            "domain": "default"
+          },
+          "close,do,when,you": {
+            "intent": "hours",
+            "domain": "default"
+          },
+          "do,open,time,what,you": {
+            "intent": "hours",
+            "domain": "default"
+          },
+          "are,on,open,weekend,you": {
+            "intent": "hours",
+            "domain": "default"
+          },
+          "busi,hour": {
+            "intent": "hours",
+            "domain": "default"
+          },
+          "open,time": {
+            "intent": "hours",
+            "domain": "default"
+          },
+          "are,avail,when,you": {
+            "intent": "hours",
+            "domain": "default"
+          },
+          "are,locat,where,you": {
+            "intent": "location",
+            "domain": "default"
+          },
+          "address,is,what,your": {
+            "intent": "location",
+            "domain": "default"
+          },
+          "do,find,how,i,you": {
+            "intent": "location",
+            "domain": "default"
+          },
+          "is,shop,where,your": {
+            "intent": "location",
+            "domain": "default"
+          },
+          "direct,place,to,your": {
+            "intent": "location",
+            "domain": "default"
+          },
+          "do,get,how,i,there": {
+            "intent": "location",
+            "domain": "default"
+          },
+          "do,serv,what,you": {
+            "intent": "menu",
+            "domain": "default"
+          },
+          "about,me,menu,tell,your": {
+            "intent": "menu",
+            "domain": "default"
+          },
+          "do,food,have,you": {
+            "intent": "menu",
+            "domain": "default"
+          },
+          "do,drink,have,what,you": {
+            "intent": "menu",
+            "domain": "default"
+          },
+          "coffe,option": {
+            "intent": "menu",
+            "domain": "default"
+          },
+          "can,eat,i,what": {
+            "intent": "menu",
+            "domain": "default"
+          },
+          "me,menu,show,the": {
+            "intent": "menu",
+            "domain": "default"
+          },
+          "do,have,wifi,you": {
+            "intent": "wifi",
+            "domain": "default"
+          },
+          "is,password,the,what,wifi": {
+            "intent": "wifi",
+            "domain": "default"
+          },
+          "can,here,i,internet,use": {
+            "intent": "wifi",
+            "domain": "default"
+          },
+          "is,there,wifi": {
+            "intent": "wifi",
+            "domain": "default"
+          },
+          "do,have,internet,you": {
+            "intent": "wifi",
+            "domain": "default"
+          },
+          "access,wifi": {
+            "intent": "wifi",
+            "domain": "default"
+          },
+          "about,weekend,what": {
+            "intent": "hours.followup",
+            "domain": "default"
+          },
+          "and,saturday": {
+            "intent": "hours.followup",
+            "domain": "default"
+          },
+          "on,sunday": {
+            "intent": "hours.followup",
+            "domain": "default"
+          },
+          "about,how,weekday": {
+            "intent": "hours.followup",
+            "domain": "default"
+          },
+          "and,on,weekend": {
+            "intent": "hours.followup",
+            "domain": "default"
+          },
+          "about,saturday,what": {
+            "intent": "hours.followup",
+            "domain": "default"
+          },
+          "and,weekend": {
+            "intent": "hours.followup",
+            "domain": "default"
+          },
+          "on,weekend": {
+            "intent": "hours.followup",
+            "domain": "default"
+          },
+          "hour,weekend": {
+            "intent": "hours.followup",
+            "domain": "default"
+          },
+          "and,saturday,sunday": {
+            "intent": "hours.followup",
+            "domain": "default"
+          },
+          "thank": {
+            "intent": "thanks",
+            "domain": "default"
+          },
+          "thank,you": {
+            "intent": "thanks",
+            "domain": "default"
+          },
+          "thx": {
+            "intent": "thanks",
+            "domain": "default"
+          },
+          "appreci,it": {
+            "intent": "thanks",
+            "domain": "default"
+          },
+          "are,who,you": {
+            "intent": "identity",
+            "domain": "default"
+          },
+          "are,what,you": {
+            "intent": "identity",
+            "domain": "default"
+          },
+          "about,me,tell,yourself": {
+            "intent": "identity",
+            "domain": "default"
+          },
+          "is,this,what": {
+            "intent": "identity",
+            "domain": "default"
+          },
+          "can,do,what,you": {
+            "intent": "identity",
+            "domain": "default"
+          },
+          "help,me": {
+            "intent": "identity",
+            "domain": "default"
+          }
+        },
+        "intentDict": {
+          "hours": "default",
+          "location": "default",
+          "menu": "default",
+          "wifi": "default",
+          "hours.followup": "default",
+          "thanks": "default",
+          "identity": "default"
+        },
+        "sentences": [
+          {
+            "domain": "default",
+            "utterance": "what are your hours",
+            "intent": "hours"
+          },
+          {
+            "domain": "default",
+            "utterance": "when do you open",
+            "intent": "hours"
+          },
+          {
+            "domain": "default",
+            "utterance": "when do you close",
+            "intent": "hours"
+          },
+          {
+            "domain": "default",
+            "utterance": "what time do you open",
+            "intent": "hours"
+          },
+          {
+            "domain": "default",
+            "utterance": "are you open on weekends",
+            "intent": "hours"
+          },
+          {
+            "domain": "default",
+            "utterance": "business hours",
+            "intent": "hours"
+          },
+          {
+            "domain": "default",
+            "utterance": "opening times",
+            "intent": "hours"
+          },
+          {
+            "domain": "default",
+            "utterance": "when are you available",
+            "intent": "hours"
+          },
+          {
+            "domain": "default",
+            "utterance": "where are you located",
+            "intent": "location"
+          },
+          {
+            "domain": "default",
+            "utterance": "what is your address",
+            "intent": "location"
+          },
+          {
+            "domain": "default",
+            "utterance": "how do I find you",
+            "intent": "location"
+          },
+          {
+            "domain": "default",
+            "utterance": "where is your shop",
+            "intent": "location"
+          },
+          {
+            "domain": "default",
+            "utterance": "directions to your place",
+            "intent": "location"
+          },
+          {
+            "domain": "default",
+            "utterance": "how do I get there",
+            "intent": "location"
+          },
+          {
+            "domain": "default",
+            "utterance": "what do you serve",
+            "intent": "menu"
+          },
+          {
+            "domain": "default",
+            "utterance": "tell me about your menu",
+            "intent": "menu"
+          },
+          {
+            "domain": "default",
+            "utterance": "do you have food",
+            "intent": "menu"
+          },
+          {
+            "domain": "default",
+            "utterance": "what drinks do you have",
+            "intent": "menu"
+          },
+          {
+            "domain": "default",
+            "utterance": "coffee options",
+            "intent": "menu"
+          },
+          {
+            "domain": "default",
+            "utterance": "what can I eat",
+            "intent": "menu"
+          },
+          {
+            "domain": "default",
+            "utterance": "show me the menu",
+            "intent": "menu"
+          },
+          {
+            "domain": "default",
+            "utterance": "do you have wifi",
+            "intent": "wifi"
+          },
+          {
+            "domain": "default",
+            "utterance": "what is the wifi password",
+            "intent": "wifi"
+          },
+          {
+            "domain": "default",
+            "utterance": "can I use internet here",
+            "intent": "wifi"
+          },
+          {
+            "domain": "default",
+            "utterance": "is there wifi",
+            "intent": "wifi"
+          },
+          {
+            "domain": "default",
+            "utterance": "do you have internet",
+            "intent": "wifi"
+          },
+          {
+            "domain": "default",
+            "utterance": "wifi access",
+            "intent": "wifi"
+          },
+          {
+            "domain": "default",
+            "utterance": "what about weekends",
+            "intent": "hours.followup"
+          },
+          {
+            "domain": "default",
+            "utterance": "and saturdays",
+            "intent": "hours.followup"
+          },
+          {
+            "domain": "default",
+            "utterance": "on sunday",
+            "intent": "hours.followup"
+          },
+          {
+            "domain": "default",
+            "utterance": "how about weekdays",
+            "intent": "hours.followup"
+          },
+          {
+            "domain": "default",
+            "utterance": "and on weekends",
+            "intent": "hours.followup"
+          },
+          {
+            "domain": "default",
+            "utterance": "what about saturday",
+            "intent": "hours.followup"
+          },
+          {
+            "domain": "default",
+            "utterance": "and weekends",
+            "intent": "hours.followup"
+          },
+          {
+            "domain": "default",
+            "utterance": "on weekends",
+            "intent": "hours.followup"
+          },
+          {
+            "domain": "default",
+            "utterance": "weekend hours",
+            "intent": "hours.followup"
+          },
+          {
+            "domain": "default",
+            "utterance": "saturdays and sundays",
+            "intent": "hours.followup"
+          },
+          {
+            "domain": "default",
+            "utterance": "thanks",
+            "intent": "thanks"
+          },
+          {
+            "domain": "default",
+            "utterance": "thank you",
+            "intent": "thanks"
+          },
+          {
+            "domain": "default",
+            "utterance": "thx",
+            "intent": "thanks"
+          },
+          {
+            "domain": "default",
+            "utterance": "appreciate it",
+            "intent": "thanks"
+          },
+          {
+            "domain": "default",
+            "utterance": "who are you",
+            "intent": "identity"
+          },
+          {
+            "domain": "default",
+            "utterance": "what are you",
+            "intent": "identity"
+          },
+          {
+            "domain": "default",
+            "utterance": "tell me about yourself",
+            "intent": "identity"
+          },
+          {
+            "domain": "default",
+            "utterance": "what is this",
+            "intent": "identity"
+          },
+          {
+            "domain": "default",
+            "utterance": "what can you do",
+            "intent": "identity"
+          },
+          {
+            "domain": "default",
+            "utterance": "help me",
+            "intent": "identity"
+          }
+        ],
+        "domains": {
+          "master_domain": {
+            "settings": {
+              "locale": "en",
+              "tag": "nlu-en",
+              "keepStopwords": true,
+              "nonefeatureValue": 1,
+              "nonedeltaMultiplier": 1.2,
+              "spellCheck": false,
+              "spellCheckDistance": 1,
+              "filterZeros": true,
+              "log": true
+            },
+            "features": {
+              "what": 1,
+              "are": 1,
+              "your": 1,
+              "hour": 1,
+              "when": 1,
+              "do": 1,
+              "you": 1,
+              "open": 1,
+              "close": 1,
+              "time": 1,
+              "on": 1,
+              "weekend": 1,
+              "busi": 1,
+              "avail": 1,
+              "where": 1,
+              "locat": 1,
+              "is": 1,
+              "address": 1,
+              "how": 1,
+              "i": 1,
+              "find": 1,
+              "shop": 1,
+              "direct": 1,
+              "to": 1,
+              "place": 1,
+              "get": 1,
+              "there": 1,
+              "serv": 1,
+              "tell": 1,
+              "me": 1,
+              "about": 1,
+              "menu": 1,
+              "have": 1,
+              "food": 1,
+              "drink": 1,
+              "coffe": 1,
+              "option": 1,
+              "can": 1,
+              "eat": 1,
+              "show": 1,
+              "the": 1,
+              "wifi": 1,
+              "password": 1,
+              "use": 1,
+              "internet": 1,
+              "here": 1,
+              "access": 1,
+              "and": 1,
+              "saturday": 1,
+              "sunday": 1,
+              "weekday": 1,
+              "thank": 1,
+              "thx": 1,
+              "appreci": 1,
+              "it": 1,
+              "who": 1,
+              "yourself": 1,
+              "this": 1,
+              "help": 1
+            },
+            "intents": {
+              "hours": 1,
+              "location": 1,
+              "menu": 1,
+              "wifi": 1,
+              "hours.followup": 1,
+              "thanks": 1,
+              "identity": 1
+            },
+            "intentFeatures": {
+              "hours": {
+                "what": 1,
+                "are": 1,
+                "your": 1,
+                "hour": 1,
+                "when": 1,
+                "do": 1,
+                "you": 1,
+                "open": 1,
+                "close": 1,
+                "time": 1,
+                "on": 1,
+                "weekend": 1,
+                "busi": 1,
+                "avail": 1
+              },
+              "location": {
+                "where": 1,
+                "are": 1,
+                "you": 1,
+                "locat": 1,
+                "what": 1,
+                "is": 1,
+                "your": 1,
+                "address": 1,
+                "how": 1,
+                "do": 1,
+                "i": 1,
+                "find": 1,
+                "shop": 1,
+                "direct": 1,
+                "to": 1,
+                "place": 1,
+                "get": 1,
+                "there": 1
+              },
+              "menu": {
+                "what": 1,
+                "do": 1,
+                "you": 1,
+                "serv": 1,
+                "tell": 1,
+                "me": 1,
+                "about": 1,
+                "your": 1,
+                "menu": 1,
+                "have": 1,
+                "food": 1,
+                "drink": 1,
+                "coffe": 1,
+                "option": 1,
+                "can": 1,
+                "i": 1,
+                "eat": 1,
+                "show": 1,
+                "the": 1
+              },
+              "wifi": {
+                "do": 1,
+                "you": 1,
+                "have": 1,
+                "wifi": 1,
+                "what": 1,
+                "is": 1,
+                "the": 1,
+                "password": 1,
+                "can": 1,
+                "i": 1,
+                "use": 1,
+                "internet": 1,
+                "here": 1,
+                "there": 1,
+                "access": 1
+              },
+              "hours.followup": {
+                "what": 1,
+                "about": 1,
+                "weekend": 1,
+                "and": 1,
+                "saturday": 1,
+                "on": 1,
+                "sunday": 1,
+                "how": 1,
+                "weekday": 1,
+                "hour": 1
+              },
+              "thanks": {
+                "thank": 1,
+                "you": 1,
+                "thx": 1,
+                "appreci": 1,
+                "it": 1
+              },
+              "identity": {
+                "who": 1,
+                "are": 1,
+                "you": 1,
+                "what": 1,
+                "tell": 1,
+                "me": 1,
+                "about": 1,
+                "yourself": 1,
+                "is": 1,
+                "this": 1,
+                "can": 1,
+                "do": 1,
+                "help": 1
+              }
+            },
+            "featuresToIntent": {
+              "what": [
+                "hours",
+                "location",
+                "menu",
+                "wifi",
+                "hours.followup",
+                "identity"
+              ],
+              "are": [
+                "hours",
+                "location",
+                "identity"
+              ],
+              "your": [
+                "hours",
+                "location",
+                "menu"
+              ],
+              "hour": [
+                "hours",
+                "hours.followup"
+              ],
+              "when": [
+                "hours"
+              ],
+              "do": [
+                "hours",
+                "location",
+                "menu",
+                "wifi",
+                "identity"
+              ],
+              "you": [
+                "hours",
+                "location",
+                "menu",
+                "wifi",
+                "thanks",
+                "identity"
+              ],
+              "open": [
+                "hours"
+              ],
+              "close": [
+                "hours"
+              ],
+              "time": [
+                "hours"
+              ],
+              "on": [
+                "hours",
+                "hours.followup"
+              ],
+              "weekend": [
+                "hours",
+                "hours.followup"
+              ],
+              "busi": [
+                "hours"
+              ],
+              "avail": [
+                "hours"
+              ],
+              "where": [
+                "location"
+              ],
+              "locat": [
+                "location"
+              ],
+              "is": [
+                "location",
+                "wifi",
+                "identity"
+              ],
+              "address": [
+                "location"
+              ],
+              "how": [
+                "location",
+                "hours.followup"
+              ],
+              "i": [
+                "location",
+                "menu",
+                "wifi"
+              ],
+              "find": [
+                "location"
+              ],
+              "shop": [
+                "location"
+              ],
+              "direct": [
+                "location"
+              ],
+              "to": [
+                "location"
+              ],
+              "place": [
+                "location"
+              ],
+              "get": [
+                "location"
+              ],
+              "there": [
+                "location",
+                "wifi"
+              ],
+              "serv": [
+                "menu"
+              ],
+              "tell": [
+                "menu",
+                "identity"
+              ],
+              "me": [
+                "menu",
+                "identity"
+              ],
+              "about": [
+                "menu",
+                "hours.followup",
+                "identity"
+              ],
+              "menu": [
+                "menu"
+              ],
+              "have": [
+                "menu",
+                "wifi"
+              ],
+              "food": [
+                "menu"
+              ],
+              "drink": [
+                "menu"
+              ],
+              "coffe": [
+                "menu"
+              ],
+              "option": [
+                "menu"
+              ],
+              "can": [
+                "menu",
+                "wifi",
+                "identity"
+              ],
+              "eat": [
+                "menu"
+              ],
+              "show": [
+                "menu"
+              ],
+              "the": [
+                "menu",
+                "wifi"
+              ],
+              "wifi": [
+                "wifi"
+              ],
+              "password": [
+                "wifi"
+              ],
+              "use": [
+                "wifi"
+              ],
+              "internet": [
+                "wifi"
+              ],
+              "here": [
+                "wifi"
+              ],
+              "access": [
+                "wifi"
+              ],
+              "and": [
+                "hours.followup"
+              ],
+              "saturday": [
+                "hours.followup"
+              ],
+              "sunday": [
+                "hours.followup"
+              ],
+              "weekday": [
+                "hours.followup"
+              ],
+              "thank": [
+                "thanks"
+              ],
+              "thx": [
+                "thanks"
+              ],
+              "appreci": [
+                "thanks"
+              ],
+              "it": [
+                "thanks"
+              ],
+              "who": [
+                "identity"
+              ],
+              "yourself": [
+                "identity"
+              ],
+              "this": [
+                "identity"
+              ],
+              "help": [
+                "identity"
+              ]
+            },
+            "neuralNetwork": {
+              "settings": {
+                "locale": "en",
+                "tag": "nlu-en",
+                "keepStopwords": true,
+                "nonefeatureValue": 1,
+                "nonedeltaMultiplier": 1.2,
+                "spellCheck": false,
+                "spellCheckDistance": 1,
+                "filterZeros": true,
+                "log": true
+              },
+              "features": [
+                "what",
+                "are",
+                "your",
+                "hour",
+                "when",
+                "do",
+                "you",
+                "open",
+                "close",
+                "time",
+                "on",
+                "weekend",
+                "busi",
+                "avail",
+                "where",
+                "locat",
+                "is",
+                "address",
+                "how",
+                "i",
+                "find",
+                "shop",
+                "direct",
+                "to",
+                "place",
+                "get",
+                "there",
+                "serv",
+                "tell",
+                "me",
+                "about",
+                "menu",
+                "have",
+                "food",
+                "drink",
+                "coffe",
+                "option",
+                "can",
+                "eat",
+                "show",
+                "the",
+                "wifi",
+                "password",
+                "use",
+                "internet",
+                "here",
+                "access",
+                "and",
+                "saturday",
+                "sunday",
+                "weekday",
+                "thank",
+                "thx",
+                "appreci",
+                "it",
+                "who",
+                "yourself",
+                "this",
+                "help"
+              ],
+              "intents": [
+                "hours",
+                "location",
+                "menu",
+                "wifi",
+                "hours.followup",
+                "thanks",
+                "identity"
+              ],
+              "perceptrons": [
+                [
+                  -1.7713589668273926,
+                  5.978253364562988,
+                  6.261969089508057,
+                  6.776461124420166,
+                  6.276541233062744,
+                  2.5774691104888916,
+                  -1.0390123128890991,
+                  9.588459014892578,
+                  9.465766906738281,
+                  7.794336318969727,
+                  6.429530143737793,
+                  -3.737061023712158,
+                  10.462739944458008,
+                  5.9850029945373535,
+                  -2.172276020050049,
+                  -1.9506125450134277,
+                  -1.3804819583892822,
+                  -1.1158298254013062,
+                  -1.4058256149291992,
+                  -1.5119680166244507,
+                  -0.9510419964790344,
+                  -0.14453239738941193,
+                  -1.1357102394104004,
+                  -1.1357102394104004,
+                  -1.1357102394104004,
+                  -0.2664431035518646,
+                  -0.3163137435913086,
+                  -1.9128243923187256,
+                  -0.6634830236434937,
+                  -0.8407760858535767,
+                  -1.0712785720825195,
+                  -0.838813304901123,
+                  -2.513587236404419,
+                  -0.8431557416915894,
+                  -0.7130692005157471,
+                  -0.4188125729560852,
+                  -0.4188125729560852,
+                  -0.5978805422782898,
+                  -0.02675456739962101,
+                  -0.13475067913532257,
+                  -0.17889510095119476,
+                  -0.7001699805259705,
+                  -0.02047797292470932,
+                  -0.0006780553376302123,
+                  -0.30382782220840454,
+                  -0.0006780553376302123,
+                  -0.21620780229568481,
+                  -0.8197731375694275,
+                  -0.2966444194316864,
+                  -3.430828094482422,
+                  0,
+                  -0.7327991724014282,
+                  -0.3052632212638855,
+                  -0.22942225635051727,
+                  -0.22942225635051727,
+                  -3.21020245552063,
+                  0,
+                  0,
+                  -0.0009814216755330563,
+                  -2.996573815299239
+                ],
+                [
+                  -1.4755585193634033,
+                  0.3163568377494812,
+                  5.290904521942139,
+                  -4.008635520935059,
+                  -1.7260048389434814,
+                  1.3560481071472168,
+                  1.2845627069473267,
+                  -0.9240657091140747,
+                  -0.7913025617599487,
+                  -0.11921180039644241,
+                  -0.46275755763053894,
+                  -0.49172377586364746,
+                  -0.0068724192678928375,
+                  -0.18863606452941895,
+                  6.323657035827637,
+                  6.486440181732178,
+                  2.9592833518981934,
+                  7.636388778686523,
+                  4.605776309967041,
+                  4.3650712966918945,
+                  2.7995777130126953,
+                  -0.16278371214866638,
+                  3.040045976638794,
+                  3.040045976638794,
+                  3.040045976638794,
+                  3.362560272216797,
+                  0.7215870022773743,
+                  -1.0710276365280151,
+                  -1.2307366132736206,
+                  -1.3637804985046387,
+                  -2.9529221057891846,
+                  -1.3524894714355469,
+                  -2.0739986896514893,
+                  -0.8485318422317505,
+                  -0.4995848834514618,
+                  -0.4047830402851105,
+                  -0.4047830402851105,
+                  -1.8140631914138794,
+                  -0.956787109375,
+                  -0.08159200102090836,
+                  -0.5220022201538086,
+                  -3.5556445121765137,
+                  -0.3985294699668884,
+                  -0.8217906355857849,
+                  -1.0588312149047852,
+                  -0.8217906355857849,
+                  -0.03366565704345703,
+                  -0.4424480199813843,
+                  -0.2750738263130188,
+                  -0.2641046941280365,
+                  -1.5543702840805054,
+                  -1.1625434160232544,
+                  -0.26199156045913696,
+                  -0.2034715712070465,
+                  -0.2034715712070465,
+                  -1.4997292757034302,
+                  0,
+                  -1.3596794605255127,
+                  -0.005104428622871637,
+                  -0.12532907625420547
+                ],
+                [
+                  2.9894187450408936,
+                  -3.807431221008301,
+                  1.988170862197876,
+                  -1.7794030904769897,
+                  -1.083095908164978,
+                  0.47243213653564453,
+                  -1.1429134607315063,
+                  -2.1379196643829346,
+                  -0.5276378393173218,
+                  -1.5847681760787964,
+                  -0.5865492820739746,
+                  -2.178982973098755,
+                  -0.0036040786653757095,
+                  0,
+                  -0.03927541524171829,
+                  0,
+                  -3.69614577293396,
+                  -1.890682339668274,
+                  -3.3001558780670166,
+                  4.951807498931885,
+                  -1.5904195308685303,
+                  -0.03927541524171829,
+                  -0.8658068776130676,
+                  -0.8658068776130676,
+                  -0.8658068776130676,
+                  -1.2959420680999756,
+                  -1.437376856803894,
+                  11.357421875,
+                  2.6400530338287354,
+                  2.007263422012329,
+                  -1.4196923971176147,
+                  8.46064567565918,
+                  5.478024005889893,
+                  8.868889808654785,
+                  5.879479885101318,
+                  6.838229656219482,
+                  6.838229656219482,
+                  -2.9280452728271484,
+                  8.663192749023438,
+                  1.983726143836975,
+                  1.2248214483261108,
+                  -5.558173179626465,
+                  -0.6593812108039856,
+                  -0.6930083632469177,
+                  -5.552697658538818,
+                  -0.6930083632469177,
+                  -0.08725101500749588,
+                  -0.5210441946983337,
+                  -2.178990125656128,
+                  -0.4562312066555023,
+                  -0.3235437870025635,
+                  -1.1114764213562012,
+                  -0.6783168911933899,
+                  -0.4258725345134735,
+                  -0.4258725345134735,
+                  -0.3577362596988678,
+                  -3.836876630783081,
+                  -0.8264866471290588,
+                  -2.616509437561035,
+                  0.6092533442643759
+                ],
+                [
+                  -3.0019314289093018,
+                  -0.8086643218994141,
+                  -1.3946642875671387,
+                  -0.48694124817848206,
+                  -0.8774526715278625,
+                  0.11309999227523804,
+                  -0.13677877187728882,
+                  -0.7104541063308716,
+                  -0.37949204444885254,
+                  -0.2405126988887787,
+                  -0.699787974357605,
+                  -1.0253394842147827,
+                  -0.20993061363697052,
+                  -0.0007989475270733237,
+                  -0.8357822299003601,
+                  -0.010655833408236504,
+                  2.4994254112243652,
+                  -0.41896748542785645,
+                  -1.8531914949417114,
+                  -0.24993398785591125,
+                  -0.531097412109375,
+                  -0.8177456855773926,
+                  -0.0060743000358343124,
+                  -0.0060743000358343124,
+                  -0.0060743000358343124,
+                  -0.9777216911315918,
+                  1.298325777053833,
+                  -0.002373358001932502,
+                  -0.06852060556411743,
+                  -1.003292202949524,
+                  -0.9216981530189514,
+                  -0.6639753580093384,
+                  3.8227508068084717,
+                  -4.351153373718262,
+                  -1.3597296476364136,
+                  -0.2565177381038666,
+                  -0.2565177381038666,
+                  0.4044281542301178,
+                  -0.42081961035728455,
+                  -0.6639753580093384,
+                  1.818178415298462,
+                  9.974807739257812,
+                  2.4821553230285645,
+                  1.8229457139968872,
+                  9.97254467010498,
+                  1.8229457139968872,
+                  3.7972381114959717,
+                  -0.7886776328086853,
+                  -0.6911728382110596,
+                  -0.4785737097263336,
+                  -0.1793225109577179,
+                  -0.860795259475708,
+                  -0.5689643025398254,
+                  -0.39772284030914307,
+                  -0.39772284030914307,
+                  -0.3106623888015747,
+                  -0.06852060556411743,
+                  -0.8873599767684937,
+                  -0.1960463672876358,
+                  0.5131163686280114
+                ],
+                [
+                  -0.788215160369873,
+                  -4.912406921386719,
+                  -2.341606855392456,
+                  2.879748582839966,
+                  -0.14103029668331146,
+                  -1.9371777772903442,
+                  -5.421629905700684,
+                  -4.428783416748047,
+                  -0.0455697737634182,
+                  -0.5613725185394287,
+                  3.3221354484558105,
+                  6.1261091232299805,
+                  -7.82867431640625,
+                  0,
+                  -0.13492771983146667,
+                  0,
+                  -2.4670488834381104,
+                  -0.1940038502216339,
+                  1.9737491607666016,
+                  -2.389021635055542,
+                  -0.031387072056531906,
+                  -0.13492771983146667,
+                  -0.8985483646392822,
+                  -0.8985483646392822,
+                  -0.8985483646392822,
+                  -1.3195010423660278,
+                  -1.4009804725646973,
+                  0,
+                  -2.755803108215332,
+                  -3.9518277645111084,
+                  3.829322338104248,
+                  -0.6534091830253601,
+                  0,
+                  0,
+                  0,
+                  -2.491971015930176,
+                  -2.491971015930176,
+                  -1.3013015985488892,
+                  -0.5691016316413879,
+                  -0.11078173667192459,
+                  -0.3394315838813782,
+                  -2.643643856048584,
+                  -0.20077715814113617,
+                  -0.45314469933509827,
+                  -0.45314469933509827,
+                  -0.45314469933509827,
+                  -2.333514451980591,
+                  1.2193843126296997,
+                  6.0270209312438965,
+                  3.7832586765289307,
+                  3.3397510051727295,
+                  -4.932129859924316,
+                  -4.924314975738525,
+                  -2.5104315280914307,
+                  -2.5104315280914307,
+                  -0.2246972918510437,
+                  -2.2131760120391846,
+                  -1.7813347578048706,
+                  -1.0800284147262573,
+                  5.097189307450553
+                ],
+                [
+                  -1.5922917127609253,
+                  -2.5794334411621094,
+                  -1.1866832971572876,
+                  -1.909457802772522,
+                  -1.0620356798171997,
+                  -2.3301775455474854,
+                  0.004620545543730259,
+                  -1.939832329750061,
+                  -0.47079867124557495,
+                  -1.4432857036590576,
+                  -1.944467544555664,
+                  -1.473656177520752,
+                  -1.4736943244934082,
+                  -0.2244429886341095,
+                  -0.747312068939209,
+                  -0.45724067091941833,
+                  -1.2671154737472534,
+                  -0.04134106636047363,
+                  -1.150780439376831,
+                  -0.8558966517448425,
+                  -0.22284282743930817,
+                  -0.2660304009914398,
+                  -0.7321567535400391,
+                  -0.7321567535400391,
+                  -0.7321567535400391,
+                  -0.0412018708884716,
+                  -0.44754254817962646,
+                  0,
+                  -0.47292712330818176,
+                  -2.149580240249634,
+                  -1.377170205116272,
+                  -0.44553762674331665,
+                  -0.8178315758705139,
+                  -0.5878799557685852,
+                  0,
+                  -1.691556692123413,
+                  -1.691556692123413,
+                  -0.8765538930892944,
+                  -0.058428701013326645,
+                  -0.3940235674381256,
+                  -0.3940235674381256,
+                  -1.934749960899353,
+                  0,
+                  -0.5018610954284668,
+                  -0.6469847559928894,
+                  -0.5018610954284668,
+                  -1.448358178138733,
+                  -1.959383249282837,
+                  -1.4237215518951416,
+                  -1.4386340379714966,
+                  -0.8551755547523499,
+                  10.89957332611084,
+                  10.902673721313477,
+                  5.451288223266602,
+                  5.451288223266602,
+                  -1.169744849205017,
+                  -0.4154978394508362,
+                  -0.5237544775009155,
+                  -1.233559012413025,
+                  3.383188407786999
+                ],
+                [
+                  5.001878261566162,
+                  5.6838836669921875,
+                  -6.841674327850342,
+                  -3.5103487968444824,
+                  -5.319228649139404,
+                  -1.5613996982574463,
+                  3.926483154296875,
+                  -4.6040191650390625,
+                  -0.6944437026977539,
+                  -2.4303646087646484,
+                  -1.6301474571228027,
+                  -3.0435585975646973,
+                  -0.24777281284332275,
+                  -3.958082437515259,
+                  -4.694525241851807,
+                  -4.582700729370117,
+                  2.7528140544891357,
+                  -1.4375250339508057,
+                  -0.5937774777412415,
+                  -6.357702732086182,
+                  -0.2617078721523285,
+                  -0.07954023033380508,
+                  -0.016004003584384918,
+                  -0.016004003584384918,
+                  -0.016004003584384918,
+                  -0.02881791815161705,
+                  -0.8623886704444885,
+                  -7.033455848693848,
+                  3.033456563949585,
+                  8.144397735595703,
+                  -1.6252235174179077,
+                  -3.393733024597168,
+                  -3.661754846572876,
+                  -0.26551353931427,
+                  -3.3721110820770264,
+                  -0.4225597381591797,
+                  -0.4225597381591797,
+                  7.251264572143555,
+                  -5.562344551086426,
+                  -1.3620593547821045,
+                  -3.1066484451293945,
+                  -2.5710933208465576,
+                  -1.7440745830535889,
+                  -0.4286642372608185,
+                  -0.4286642372608185,
+                  -0.4286642372608185,
+                  -0.010836275294423103,
+                  -0.052642323076725006,
+                  -3.0430362224578857,
+                  -0.005998586770147085,
+                  -0.22633522748947144,
+                  -3.593554735183716,
+                  -0.33238354325294495,
+                  -0.2135455161333084,
+                  -0.2135455161333084,
+                  5.010659694671631,
+                  5.065128326416016,
+                  6.864017963409424,
+                  6.473479747772217,
+                  -0.3324018789804389
+                ]
+              ]
+            }
+          }
+        }
+      }
+    },
+    "intentDomains": {},
+    "extraSentences": [
+      [
+        "en",
+        "what are your hours"
+      ],
+      [
+        "en",
+        "when do you open"
+      ],
+      [
+        "en",
+        "when do you close"
+      ],
+      [
+        "en",
+        "what time do you open"
+      ],
+      [
+        "en",
+        "are you open on weekends"
+      ],
+      [
+        "en",
+        "business hours"
+      ],
+      [
+        "en",
+        "opening times"
+      ],
+      [
+        "en",
+        "when are you available"
+      ],
+      [
+        "en",
+        "where are you located"
+      ],
+      [
+        "en",
+        "what is your address"
+      ],
+      [
+        "en",
+        "how do I find you"
+      ],
+      [
+        "en",
+        "where is your shop"
+      ],
+      [
+        "en",
+        "directions to your place"
+      ],
+      [
+        "en",
+        "how do I get there"
+      ],
+      [
+        "en",
+        "what do you serve"
+      ],
+      [
+        "en",
+        "tell me about your menu"
+      ],
+      [
+        "en",
+        "do you have food"
+      ],
+      [
+        "en",
+        "what drinks do you have"
+      ],
+      [
+        "en",
+        "coffee options"
+      ],
+      [
+        "en",
+        "what can I eat"
+      ],
+      [
+        "en",
+        "show me the menu"
+      ],
+      [
+        "en",
+        "do you have wifi"
+      ],
+      [
+        "en",
+        "what is the wifi password"
+      ],
+      [
+        "en",
+        "can I use internet here"
+      ],
+      [
+        "en",
+        "is there wifi"
+      ],
+      [
+        "en",
+        "do you have internet"
+      ],
+      [
+        "en",
+        "wifi access"
+      ],
+      [
+        "en",
+        "what about weekends"
+      ],
+      [
+        "en",
+        "and saturdays"
+      ],
+      [
+        "en",
+        "on sunday"
+      ],
+      [
+        "en",
+        "how about weekdays"
+      ],
+      [
+        "en",
+        "and on weekends"
+      ],
+      [
+        "en",
+        "what about saturday"
+      ],
+      [
+        "en",
+        "and weekends"
+      ],
+      [
+        "en",
+        "on weekends"
+      ],
+      [
+        "en",
+        "weekend hours"
+      ],
+      [
+        "en",
+        "saturdays and sundays"
+      ],
+      [
+        "en",
+        "thanks"
+      ],
+      [
+        "en",
+        "thank you"
+      ],
+      [
+        "en",
+        "thx"
+      ],
+      [
+        "en",
+        "appreciate it"
+      ],
+      [
+        "en",
+        "who are you"
+      ],
+      [
+        "en",
+        "what are you"
+      ],
+      [
+        "en",
+        "tell me about yourself"
+      ],
+      [
+        "en",
+        "what is this"
+      ],
+      [
+        "en",
+        "what can you do"
+      ],
+      [
+        "en",
+        "help me"
+      ]
+    ]
+  },
+  "ner": {
+    "settings": {
+      "tag": "ner",
+      "entityPreffix": "%",
+      "entitySuffix": "%"
+    },
+    "rules": {}
+  },
+  "nlgManager": {
+    "settings": {
+      "tag": "nlg-manager"
+    },
+    "responses": {
+      "en": {
+        "hours": [
+          {
+            "answer": "We're open Monday-Friday 7am-7pm, Saturday-Sunday 8am-6pm!"
+          }
+        ],
+        "location": [
+          {
+            "answer": "Find us at 123 Coffee Lane, Downtown. Look for the blue awning!"
+          }
+        ],
+        "menu": [
+          {
+            "answer": "We serve espresso drinks, pour-overs, pastries, and sandwiches. Our specialty is the honey lavender latte!"
+          }
+        ],
+        "wifi": [
+          {
+            "answer": "Free WiFi! Password is: BrewedAwakening2025"
+          }
+        ],
+        "hours.followup": [
+          {
+            "answer": "On weekends (Saturday-Sunday) we open at 8am and close at 6pm!"
+          }
+        ],
+        "thanks": [
+          {
+            "answer": "You're welcome! Feel free to ask if you need anything else!"
+          }
+        ],
+        "identity": [
+          {
+            "answer": "I'm a Coffee Shop assistant bot! I can help answer questions about our hours, location, menu, and WiFi. What would you like to know?"
+          }
+        ]
+      }
+    }
+  },
+  "actionManager": {
+    "settings": {
+      "tag": "action-manager"
+    },
+    "actions": {}
+  },
+  "slotManager": {}
+}
