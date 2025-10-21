@@ -2,6 +2,8 @@
 
 An advanced, NLP-powered chatbot with context awareness, session management, and intent recognition. Built with Node.js/Express backend using node-nlp and Next.js frontend.
 
+> **Part of the Complete Guide:** This repository is part of the comprehensive tutorial [Build Your First FAQ Chatbot with Node.js: A Complete Beginner's Guide](https://toolsana.com/blog/nodejs-faq-chatbot-beginners-guide/)
+
 ## Features
 
 - **Natural Language Processing** with node-nlp for intent recognition
